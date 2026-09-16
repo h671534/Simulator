@@ -1,0 +1,173 @@
+{
+  "name": "sixth",
+  "id": "Sixth",
+  "publisher": "Sixth",
+  "displayName": "GPT4, AI Realtime code scanner ,Autocomplete and Highlighter for Javascript, Python, Typescript, PHP, Go, Java & more: Sixth SAST",
+  "description": "GPT4 AI Realtime code scanner vscode extension for helping developers with code and application security. Our realtime AI model protects applications from malicious exploitations by identifying and providing fixes to security loopholes in them for every line of code you write, Sixth SAST supports all major languages including JavaScript, Python, Java, Typescript c/c++ and more",
+  "version": "0.1.47",
+  "icon": "waves.png",
+  "engines": {
+    "vscode": "^1.43.0"
+  },
+  "categories": [
+    "Other",
+    "Snippets",
+    "Programming Languages",
+    "Debuggers",
+    "SCM Providers",
+    "Extension Packs",
+    "Machine Learning",
+    "Visualization",
+    "Education",
+    "Testing"
+  ],
+  "galleryBanner": {
+    "color": "#8C30F5",
+    "theme": "dark"
+  },
+  "keywords": [
+    "ai",
+    "autocomplete",
+    "assistant",
+    "bash",
+    "GPT4",
+    "GPT3",
+    "GPT3-turbo",
+    "GPT3.5-turbo",
+    "GPT4-turbo",
+    "GPTs",
+    "GPT",
+    "DALLE",
+    "DALL.E",
+    "BARD",
+    "c",
+    "c#",
+    "c++",
+    "chat",
+    "css",
+    "code-recommendation",
+    "code completetion",
+    "cpp",
+    "csharp",
+    "documentation",
+    "go",
+    "golang",
+    "haskell",
+    "html",
+    "java",
+    "intellicode",
+    "intellisense",
+    "javascript",
+    "julia",
+    "keybindings",
+    "kite",
+    "kotlin",
+    "node",
+    "domination",
+    "node.js",
+    "lua",
+    "method-completetion",
+    "ocaml",
+    "python",
+    "react",
+    "refeactor",
+    "ruby",
+    "rust",
+    "snippets",
+    "swift",
+    "typescript",
+    "highlighting",
+    "syntax",
+    "syntax-checker",
+    "cybersecurity",
+    "OWASP",
+    "CWE",
+    "CVE",
+    "SQL Injection",
+    "XSS",
+    "highlighter",
+    "debuggers",
+    "interactive"
+  ],
+  "onStartupFinished": true,
+  "activationEvents": [
+    "onStartup",
+    "onLanguage"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./snippets.json"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "package-explorer",
+          "title": "Sixth",
+          "icon": "waves.svg"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "nodeDependencies",
+        "contents": "No node dependencies found [learn more](https://www.npmjs.com/).\n[Add Dependency](command:nodeDependencies.addEntry)"
+      }
+    ],
+    "views": {
+      "package-explorer": [
+        {
+          "type": "webview",
+          "id": "nodeDependencies",
+          "name": "",
+          "icon": "waves.svg",
+          "contextualTitle": "Package Explorer",
+          "order": 100
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js",
+    "rebuild": "electron-rebuild --version 27.2.3",
+    "start-server-sh": "./setup.sh",
+    "start-server-bat": "setup.bat"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.1",
+    "@types/node": "16.x",
+    "@types/vscode": "^1.43.0",
+    "@types/ws": "^8.5.10",
+    "@typescript-eslint/eslint-plugin": "^6.4.1",
+    "@typescript-eslint/parser": "^6.4.1",
+    "@vscode/test-electron": "^2.3.4",
+    "electron-rebuild": "^3.2.9",
+    "eslint": "^8.47.0",
+    "glob": "^10.3.3",
+    "mocha": "^10.2.0",
+    "tree-sitter-cli": "^0.15.3",
+    "tree-sitter-javascript": "^0.15.0",
+    "tree-sitter-rust": "^0.15.0",
+    "typescript": "^5.1.6"
+  },
+  "dependencies": {
+    "@types/vscode-webview": "^1.57.2",
+    "axios": "^x.x.x",
+    "detect-secrets": "^1.0.6",
+    "i": "^0.3.7",
+    "js-yaml": "^4.1.0",
+    "natural": "^6.7.2",
+    "tree-sitter": "^v0.20.6",
+    "tree-sitter-javascript": "^0.15.0",
+    "web-tree-sitter": "^0.22.2",
+    "ws": "^8.14.2"
+  }
+}

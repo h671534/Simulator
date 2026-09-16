@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+		<Metadata>
+			<Identity Language="en-US" Id="sixth" Version="0.1.47" Publisher="Sixth" />
+			<DisplayName>GPT4, AI Realtime code scanner ,Autocomplete and Highlighter for Javascript, Python, Typescript, PHP, Go, Java &amp; more: Sixth SAST</DisplayName>
+			<Description xml:space="preserve">GPT4 AI Realtime code scanner vscode extension for helping developers with code and application security. Our realtime AI model protects applications from malicious exploitations by identifying and providing fixes to security loopholes in them for every line of code you write, Sixth SAST supports all major languages including JavaScript, Python, Java, Typescript c/c++ and more</Description>
+			<Tags>ai,autocomplete,assistant,bash,GPT4,GPT3,GPT3-turbo,GPT3.5-turbo,GPT4-turbo,GPTs,GPT,DALLE,DALL.E,BARD,c,c#,c++,chat,css,code-recommendation,code completetion,cpp,csharp,documentation,go,golang,haskell,html,java,intellicode,intellisense,javascript,julia,keybindings,kite,kotlin,node,domination,node.js,lua,method-completetion,ocaml,python,react,refeactor,ruby,rust,snippets,swift,typescript,highlighting,syntax,syntax-checker,cybersecurity,OWASP,CWE,CVE,SQL Injection,XSS,highlighter,debuggers,interactive,snippet</Tags>
+			<Categories>Other,Snippets,Programming Languages,Debuggers,SCM Providers,Extension Packs,Machine Learning,Visualization,Education,Testing</Categories>
+			<GalleryFlags>Public</GalleryFlags>
+			
+			<Properties>
+				<Property Id="Microsoft.VisualStudio.Code.Engine" Value="^1.43.0" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionDependencies" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionPack" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="workspace" />
+				<Property Id="Microsoft.VisualStudio.Code.LocalizedLanguages" Value="" />
+				
+				
+				
+				
+				
+				<Property Id="Microsoft.VisualStudio.Services.Branding.Color" Value="#8C30F5" />
+				<Property Id="Microsoft.VisualStudio.Services.Branding.Theme" Value="dark" />
+				<Property Id="Microsoft.VisualStudio.Services.GitHubFlavoredMarkdown" Value="true" />
+				<Property Id="Microsoft.VisualStudio.Services.Content.Pricing" Value="Free"/>
+
+				
+				
+			</Properties>
+			
+			<Icon>extension/waves.png</Icon>
+		</Metadata>
+		<Installation>
+			<InstallationTarget Id="Microsoft.VisualStudio.Code"/>
+		</Installation>
+		<Dependencies/>
+		<Assets>
+			<Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true" />
+			<Asset Type="Microsoft.VisualStudio.Services.Content.Details" Path="extension/README.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Content.Changelog" Path="extension/CHANGELOG.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Icons.Default" Path="extension/waves.png" Addressable="true" />
+		</Assets>
+	</PackageManifest>

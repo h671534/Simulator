@@ -1,0 +1,9 @@
+2026-09-14T06:49:56.782Z [INFO] Shell completions: no supported shell detected, skipping
+2026-09-14T06:49:56.783Z [INFO] Starting CLI in server mode (stdio)
+2026-09-14T06:49:56.824Z [INFO] Starting CLI in stdio mode (Rust JSON-RPC engine)
+2026-09-14T06:49:56.838Z [INFO] CLI server ready (stdio mode, Rust JSON-RPC engine)
+2026-09-14T06:49:56.839Z [INFO] Server started, waiting for requests
+2026-09-14T06:51:13.508Z [INFO] Preparing runtime for graceful shutdown
+2026-09-14T06:51:13.508Z [INFO] Starting graceful shutdown of CLI server
+2026-09-14T06:51:13.509Z [INFO] Destroying 0 active sessions
+2026-09-14T06:51:13.682Z [INFO] CLI server prepared for shutdown; transport remains open for RPC response

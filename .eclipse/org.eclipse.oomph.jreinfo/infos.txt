@@ -1,0 +1,1 @@
+C:\Program Files\Java\jdk-20;20;0;2;64;true;1691254085798;x86_64

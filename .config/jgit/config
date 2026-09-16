@@ -1,0 +1,6 @@
+[filesystem "Eclipse Adoptium|17.0.7|1214674429"]
+	timestampResolution = 999 microseconds
+	minRacyThreshold = 0 nanoseconds
+[filesystem "Eclipse Adoptium|23.0.1|1214674429"]
+	timestampResolution = 1010 microseconds
+	minRacyThreshold = 0 nanoseconds
