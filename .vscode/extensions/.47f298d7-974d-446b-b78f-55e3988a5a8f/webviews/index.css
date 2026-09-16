@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind variants;
+
+textarea,
+input {
+  outline: none !important;
+}
+
+.ant-popover-arrow,
+.ant-dropdown-arrow {
+  display: none !important;
+}
+
+.ant-popover-inner {
+  background-color: transparent !important;
+  padding: 0px !important;
+}
