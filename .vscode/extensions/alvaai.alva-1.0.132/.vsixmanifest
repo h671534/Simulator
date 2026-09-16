@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+		<Metadata>
+			<Identity Language="en-US" Id="Alva" Version="1.0.132" Publisher="AlvaAI" />
+			<DisplayName>Alva - AI Assistant, Chat &amp; Code Lab</DisplayName>
+			<Description xml:space="preserve">Autocorrect, secure, test, and improve code with AI</Description>
+			<Tags>artificial intelligence,ai-tools,chatgpt,gpt4,gpt3,gpt,ai,code integrity,code analysis,code quality,static analysis,machine learning,deep learning,nlp,autocorrect,code generator,code review,automated review,software quality,reliability,error detection,vulnerabilities,vulnerability scanner,compliance,syntax,semantics,refactoring,debugging,integration,deployment,devops,sdlc,modelling,anomaly,optimization,management,monitoring,algorithms,data science,integrity,security,cybersecurity,assessment,audit,detection,prediction,standardization,clean code,efficiency,maintenance,correctness,practices,languages,complexity,engineering,analysis,ethics,neural networks,testing,coverage,scalability,documentation,python,java,c++,c#,css,javascript,typescript,ruby,swift,rust,golang,kotlin,perl,php,sql,r,scala,lua,shell</Tags>
+			<Categories>Programming Languages,Machine Learning,Extension Packs,Education,Snippets,Debuggers,Linters</Categories>
+			<GalleryFlags>Public</GalleryFlags>
+			
+			<Properties>
+				<Property Id="Microsoft.VisualStudio.Code.Engine" Value="^1.73.0" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionDependencies" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionPack" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="workspace" />
+				<Property Id="Microsoft.VisualStudio.Code.LocalizedLanguages" Value="" />
+				
+				
+				<Property Id="Microsoft.VisualStudio.Services.Links.Source" Value="https://gitlab.com/mineitan/gpt-code.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Getstarted" Value="https://gitlab.com/mineitan/gpt-code.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Repository" Value="https://gitlab.com/mineitan/gpt-code.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Support" Value="https://gitlab.com/mineitan/gpt-code/issues" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Learn" Value="https://gitlab.com/mineitan/gpt-code#readme" />
+				
+				
+				<Property Id="Microsoft.VisualStudio.Services.GitHubFlavoredMarkdown" Value="true" />
+				<Property Id="Microsoft.VisualStudio.Services.Content.Pricing" Value="Free"/>
+
+				
+				
+			</Properties>
+			
+			<Icon>extension/resources/extensionIcon.png</Icon>
+		</Metadata>
+		<Installation>
+			<InstallationTarget Id="Microsoft.VisualStudio.Code"/>
+		</Installation>
+		<Dependencies/>
+		<Assets>
+			<Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true" />
+			<Asset Type="Microsoft.VisualStudio.Services.Content.Details" Path="extension/README.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Content.Changelog" Path="extension/CHANGELOG.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Icons.Default" Path="extension/resources/extensionIcon.png" Addressable="true" />
+		</Assets>
+	</PackageManifest>

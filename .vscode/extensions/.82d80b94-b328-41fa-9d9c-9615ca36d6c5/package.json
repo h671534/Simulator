@@ -1,0 +1,236 @@
+{
+  "name": "getbotai",
+  "displayName": "GetBotAI Code assistant",
+  "publisher": "FutureTechNexus",
+  "description": "GetBotAI is your AI assistant designed to assist developers and software engineers by offering real-time code completion, bug fixes, error identification, code explanation, code optimization, deadlock issue detection, SQL injection reviews, and resource leak identification.",
+  "icon": "/resources/vs-code-logo.png",
+  "version": "4.0.2",
+  "engines": {
+    "vscode": "^1.75.1"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages",
+    "Machine Learning",
+    "Education",
+    "Snippets",
+    "Testing",
+    "Debuggers",
+    "AI"
+  ],
+  "keywords": [
+    "ai",
+    "code-assistant",
+    "code-completion",
+    "code-optimization",
+    "debugging",
+    "chat gpt",
+    "github",
+    "claude",
+    "sonnet",
+    "gemini",
+    "security",
+    "code-analysis",
+    "code-review",
+    "resource-leaks",
+    "deadlock-detection",
+    "cucumber",
+    "testing",
+    "productivity",
+    "ai"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "capabilities": {
+    "codeLensProvider": {
+      "resolveProvider": "true"
+    }
+  },
+  "contributes": {
+    "keybindings": [
+      {
+        "command": "getbot.apply-edit",
+        "key": "ctrl+shift+p"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "getbot.commands",
+        "label": "GetBotAI",
+        "icon": "/resources/logo.png"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "getbot.commands",
+          "group": "navigation"
+        }
+      ],
+      "getbot.commands": [
+        {
+          "command": "getbot.openChat"
+        },
+        {
+          "command": "getbot.explainCode"
+        },
+        {
+          "command": "getbot.createUnitTests"
+        },
+        {
+          "command": "getbot.improveCode"
+        },
+        {
+          "command": "getbot.findError"
+        },
+        {
+          "command": "getbot.reviewSQLInjection"
+        },
+        {
+          "command": "getbot.styleCheck"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "getbot.apply-edit",
+        "title": "Apply Edit",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.openChat",
+        "title": "Open Chat",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.styleCheck",
+        "title": "Style Check",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.explainCode",
+        "title": "Explain Code",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.createUnitTests",
+        "title": "Create Unit Tests",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.improveCode",
+        "title": "Improve Code",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.findError",
+        "title": "Find Error in Code",
+        "category": "GetBot"
+      },
+      {
+        "command": "getbot.reviewSQLInjection",
+        "title": "Review Code for SQL Injection:",
+        "category": "GetBot"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "getbot",
+          "title": "GetBotAI",
+          "icon": "resources/logo.png"
+        }
+      ]
+    },
+    "views": {
+      "getbot": [
+        {
+          "name": "GetBotAI",
+          "id": "getbot.chat",
+          "type": "webview",
+          "icon": "resources/logo.png",
+          "contextualTitle": "GetBotAI"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc src/extension.ts --outDir out --jsx react",
+    "watch": "tsc -watch src/extension.ts --outDir out --jsx react",
+    "app:watch": "node esbuild.mjs --watch",
+    "app:build": "node esbuild.mjs",
+    "app:type-check": "tsc --project webview.tsconfig.json --noEmit",
+    "watch:all": "concurrently --kill-others \"npm run watch\" \"npm run app:watch\"",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "vscode-test",
+    "release": "npm run app:build && npm run compile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GetBotAI/code-assistant-extensions.git"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.16",
+    "@types/cors": "^2.8.17",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "18.x",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@types/react-image-crop": "^8.1.6",
+    "@types/react-syntax-highlighter": "^15.5.11",
+    "@types/vscode": "^1.75.1",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "@vscode/test-cli": "^0.0.4",
+    "@vscode/test-electron": "^2.3.8",
+    "esbuild": "^0.20.2",
+    "esbuild-style-plugin": "^1.6.3",
+    "eslint": "^8.54.0",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.3.2"
+  },
+  "dependencies": {
+    "@radix-ui/react-icons": "^1.3.2",
+    "@radix-ui/react-label": "^2.1.1",
+    "@radix-ui/react-popover": "^1.1.4",
+    "@radix-ui/react-slot": "^1.1.1",
+    "@radix-ui/react-tooltip": "^1.1.6",
+    "@react-oauth/google": "^0.12.1",
+    "@tanstack/react-query": "^5.28.9",
+    "antd": "^5.15.4",
+    "autoprefixer": "^10.4.16",
+    "axios": "^1.6.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "date-fns": "^3.6.0",
+    "framer-motion": "^11.0.23",
+    "konva": "^9.3.13",
+    "lucide-react": "^0.471.0",
+    "postcss": "^8.4.32",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.54.2",
+    "react-icons": "^4.12.0",
+    "react-image-crop": "^11.0.5",
+    "react-konva": "^18.2.10",
+    "react-markdown": "^9.0.1",
+    "react-pin-field": "^3.1.5",
+    "react-syntax-highlighter": "^15.5.0",
+    "rehype-dom-stringify": "^4.0.0",
+    "rehype-raw": "^7.0.0",
+    "remark-gfm": "^4.0.0",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^2.6.0",
+    "tailwind-scrollbar": "^3.1.0",
+    "tailwindcss": "^3.4.4",
+    "tailwindcss-animate": "^1.0.7",
+    "zod": "^3.24.1",
+    "zustand": "^4.5.4"
+  }
+}

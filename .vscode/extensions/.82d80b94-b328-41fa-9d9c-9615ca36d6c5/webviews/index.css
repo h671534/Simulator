@@ -1,0 +1,255 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind variants;
+
+@layer base {
+  :root,
+  body {
+    color-scheme: light;
+  }
+
+  :root {
+    --surface-primary: 0, 0%, 100%;
+    --surface-secondary: 0, 0%, 95%;
+    --surface-tertiary: 0, 0%, 90%;
+    --surface-elevated: 0, 0%, 100%;
+    --surface-overlay: 0, 0%, 8%, 0.5;
+
+    --scrollbar-thumb: 0, 0%, 82%;
+    --scrollbar-thumb-hover: 0, 0%, 90%;
+    --scrollbar-thumb-active: 0, 0%, 82%;
+
+    --text-primary: 0, 0%, 10%;
+    --text-muted: 0, 0%, 42%;
+    --text-disabled: 0, 0%, 65%;
+
+    --border-primary: 0, 0%, 82%;
+    --border-muted: 0, 0%, 90%;
+
+    --interactive-primary: 206, 100%, 42%;
+    --interactive-primary-hover: 208, 84%, 40%;
+
+    --interactive-secondary: 0, 0%, 95%;
+    --interactive-secondary-hover: 0, 0%, 90%;
+    --interactive-secondary-active: 0, 0%, 82%;
+
+    --interactive-disabled: 0, 0%, 65%;
+
+    --feedback-error: 358, 63%, 51%;
+    --feedback-warning: 42, 97%, 38%;
+    --feedback-success: 120, 77%, 27%;
+    --feedback-info: 206, 100%, 42%;
+
+    --code-foreground: 0deg 46.84% 53.53%;
+    --code-surface: 0deg 0% 90.12%;
+
+    --selection-background: 206deg 100% 64.45%;
+  }
+
+  [data-theme="dark"] {
+    color-scheme: dark;
+
+    --surface-primary: 0, 0%, 12%;
+    --surface-secondary: 240, 3%, 18%;
+    --surface-tertiary: 240, 3%, 25%;
+    --surface-elevated: 240, 1%, 15%;
+    --surface-overlay: 0, 0%, 5%, 0.8;
+
+    --scrollbar-thumb: 240, 3%, 25%;
+    --scrollbar-thumb-hover: 240, 3%, 18%;
+    --scrollbar-thumb-active: 240, 1%, 31%;
+
+    --text-primary: 0, 0%, 80%;
+    --text-muted: 0, 0%, 59%;
+    --text-disabled: 0, 0%, 42%;
+
+    --border-primary: 240, 3%, 25%;
+    --border-muted: 240, 3%, 18%;
+
+    --interactive-primary: 204, 84%, 33%;
+    --interactive-primary-hover: 204, 83%, 40%;
+
+    --interactive-secondary: 240, 3%, 18%;
+    --interactive-secondary-hover: 240, 3%, 25%;
+    --interactive-secondary-active: 240, 1%, 31%;
+
+    --interactive-disabled: 0, 0%, 42%;
+
+    --feedback-error: 10, 86%, 70%;
+    --feedback-warning: 48, 100%, 50%;
+    --feedback-success: 117, 45%, 67%;
+    --feedback-info: 208, 100%, 73%;
+
+    --code-foreground: 57.49deg 70.95% 64.19%;
+    --code-surface: 0deg 0% 20.48%;
+
+    --selection-background: 210, 52%, 31%;
+  }
+
+  body {
+    @apply !font-sans antialiased;
+    background-color: hsl(var(--surface-primary));
+    color: hsl(var(--text-primary));
+  }
+
+  *::selection {
+    background-color: hsl(var(--selection-background));
+    color: hsl(var(--text-primary));
+  }
+}
+
+@layer base {
+}
+
+textarea,
+input {
+  outline: none !important;
+}
+
+/* Container */
+
+.wrapper {
+  @apply w-[clamp(45%,800px,98%)] mx-auto;
+}
+
+.ant-popover-arrow,
+.ant-dropdown-arrow {
+  display: none !important;
+}
+
+.ant-popover-inner {
+  background-color: transparent !important;
+  padding: 0px !important;
+}
+
+/* Buttons */
+
+button:focus-visible {
+  @apply border-transparent outline-none ring-2;
+  ring-color: var(--interactive-primary);
+}
+
+/* SCROLLBAR */
+
+.thin-scrollbar::-webkit-scrollbar {
+  @apply w-1;
+}
+
+.thin-scrollbar::-webkit-scrollbar-corner {
+  @apply hidden;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  @apply rounded-full;
+  background-color: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  @apply rounded-full;
+  background-color: hsl(var(--scrollbar-thumb));
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: hsl(var(--scrollbar-thumb-hover));
+  opacity: 0.8;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:active {
+  background-color: hsl(var(--scrollbar-thumb-active));
+}
+
+/* GLOW */
+
+.glow {
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -50%;
+    top: 50%;
+    translate: 0 -50%;
+    background-color: var(--glow-bg-color, #ffffff4d);
+    filter: blur(6px);
+    width: 15px;
+    height: 200%;
+    rotate: -45deg;
+    transform-origin: center center;
+    animation: glow var(--glow-duration, 3.5s)
+      cubic-bezier(0.14, 0.75, 0.2, 1.01) infinite;
+  }
+}
+
+@keyframes glow {
+  from {
+    left: -50%;
+  }
+  to {
+    left: 150%;
+  }
+}
+
+.code-block {
+  @apply px-1.5 py-0.5 rounded-md text-sm;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace !important;
+
+  color: hsl(var(--code-foreground));
+  background-color: hsl(var(--code-surface));
+}
+
+code {
+  background-color: transparent;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace !important;
+}
+
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace !important;
+}
+
+[data-radix-popper-content-wrapper] [role="dialog"] {
+  @apply rounded-2xl;
+}
+
+/* Skeleton */
+
+.skeleton {
+  position: relative;
+  overflow: clip;
+  background-color: var(--sk-surface, hsl(var(--surface-secondary)));
+  border-radius: var(--sk-border-radius, 0.5rem);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      hsl(var(--surface-tertiary), 0) 0%,
+      hsl(var(--surface-tertiary)) 20% 70%,
+      hsl(var(--surface-tertiary), 0) 80%
+    );
+    background-size: 200% 100%;
+    animation: sk-shimmer 1.5s cubic-bezier(0.4, 0, 0.9, 1) infinite;
+    animation-delay: var(--sk-delay, 0s);
+    animation-duration: var(--sk-duration, 1.5s);
+    transform: translateX(-100%);
+    filter: blur(4px);
+  }
+}
+
+@keyframes sk-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
