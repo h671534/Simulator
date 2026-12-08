@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-522425b4-0b9c-4ff1-ae8d-c535c91b4f51.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 69b66481-a369-4bcd-8ecb-d73a9c2133d3"
+  },
+  "pid": 6132,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1796716633624,
+  "workspaceFolders": [
+    "c:\\Users\\elara\\OneDrive\\Skrivebord\\Drone Race"
+  ],
+  "isTrusted": true
+}

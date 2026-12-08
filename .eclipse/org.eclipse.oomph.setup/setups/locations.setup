@@ -7,18 +7,11 @@
     <key href="file:/C:/Users/elara/eclipse/java-2024-12/eclipse/configuration/org.eclipse.oomph.setup/installation.setup#/"/>
     <value href="file:/C:/Users/elara/eclipse-workspace/.metadata/.plugins/org.eclipse.oomph.setup/workspace.setup#/"/>
   </installation>
-  <installation>
-    <key href="file:/C:/Users/elara/Downloads/eclipse-java-2023-06-R-win32-x86_64/eclipse/configuration/org.eclipse.oomph.setup/installation.setup#/"/>
-    <value href="file:/C:/Users/elara/OneDrive/Skrivebord/.metadata/.plugins/org.eclipse.oomph.setup/workspace.setup#/"/>
-    <value href="file:/C:/Users/elara/eclipse-workspace/.metadata/.plugins/org.eclipse.oomph.setup/workspace.setup#/"/>
-  </installation>
   <workspace>
     <key href="file:/C:/Users/elara/eclipse-workspace/.metadata/.plugins/org.eclipse.oomph.setup/workspace.setup#/"/>
     <value href="file:/C:/Users/elara/eclipse/java-2024-12/eclipse/configuration/org.eclipse.oomph.setup/installation.setup#/"/>
-    <value href="file:/C:/Users/elara/Downloads/eclipse-java-2023-06-R-win32-x86_64/eclipse/configuration/org.eclipse.oomph.setup/installation.setup#/"/>
   </workspace>
   <workspace>
     <key href="file:/C:/Users/elara/OneDrive/Skrivebord/.metadata/.plugins/org.eclipse.oomph.setup/workspace.setup#/"/>
-    <value href="file:/C:/Users/elara/Downloads/eclipse-java-2023-06-R-win32-x86_64/eclipse/configuration/org.eclipse.oomph.setup/installation.setup#/"/>
   </workspace>
 </setup:LocationCatalog>

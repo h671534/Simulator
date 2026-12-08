@@ -1,5 +1,0 @@
-2026-09-13T18:25:25.893Z [INFO] Shell completions: no supported shell detected, skipping
-2026-09-13T18:25:25.894Z [INFO] Starting CLI in server mode (stdio)
-2026-09-13T18:25:25.914Z [INFO] Starting CLI in stdio mode (Rust JSON-RPC engine)
-2026-09-13T18:25:25.923Z [INFO] CLI server ready (stdio mode, Rust JSON-RPC engine)
-2026-09-13T18:25:25.923Z [INFO] Server started, waiting for requests
