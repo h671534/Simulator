@@ -1,0 +1,17 @@
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\bin\Debug\net11.0\Drone Race.exe
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\bin\Debug\net11.0\Drone Race.deps.json
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\bin\Debug\net11.0\Drone Race.runtimeconfig.json
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\bin\Debug\net11.0\Drone Race.runtimeconfig.dev.json
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\bin\Debug\net11.0\Drone Race.dll
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\bin\Debug\net11.0\Drone Race.pdb
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.AssemblyInfoInputs.cache
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.AssemblyInfo.cs
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.csproj.CoreCompileInputs.cache
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.sourcelink.json
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.dll
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\refint\Drone Race.dll
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.pdb
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.genruntimeconfig.cache
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\ref\Drone Race.dll
+c:\Users\elara\OneDrive\Skrivebord\Drone Race\obj\Debug\net11.0\Drone Race.csproj.Up2Date
